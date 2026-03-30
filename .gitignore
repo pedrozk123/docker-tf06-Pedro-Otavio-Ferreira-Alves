@@ -1,0 +1,7 @@
+# Ignorar volumes de dados locais (se houver)
+postgres_data/
+redis_data/
+
+# Ignorar arquivos do sistema
+.DS_Store
+Thumbs.db

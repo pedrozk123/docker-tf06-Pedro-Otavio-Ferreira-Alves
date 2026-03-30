@@ -1,0 +1,3 @@
+FROM nginx:alpine
+# Instala o ping para podermos testar a rede interna depois
+RUN apk add --no-cache iputils
